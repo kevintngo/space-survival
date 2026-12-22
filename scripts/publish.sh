@@ -17,4 +17,5 @@ git add -A
 git commit -qm "Publish ${1:-build}" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git push -f origin HEAD:gh-pages
 cd - > /dev/null
+git worktree remove --force "$tree"
 git branch -D pages-build > /dev/null 2>&1 || true

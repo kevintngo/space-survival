@@ -1,0 +1,1 @@
+var e={title:`Soon`,lines:[],keys:[]};function t(){return{start(){},update(){},render(){},dispose(){}}}export{t as create,e as info};
